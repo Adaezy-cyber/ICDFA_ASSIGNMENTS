@@ -1,7 +1,0 @@
-No,Action Item,Owner,Target Date,Metric for Success
-1,Contain backlog: log and action all ignored deletion requests; notify individuals,Privacy Office (DPO) with Customer Support lead,2027-02-28,100% of known backlog fulfilled or lawfully refused with written reason
-2,Appoint accountable owner; approve DSR policy and procedure with SLAs,Chief Compliance Officer; approval by General Counsel,2027-03-15,Policy approved and published; owner named; RACI signed off
-3,Centralise intake and tracking (web form; ticketing with SLA clock; audit trail),IT / Business Systems with Privacy Office,2027-04-30,100% of requests logged centrally; zero outside system in monthly sampling
-4,Build data inventory and deletion capability across production/backups/analytics/CRM/sub-processors,Engineering and Data Platform with Procurement,2027-07-31,100% in-scope systems mapped; >=95% of sampled deletions verified complete
-5,Train customer-facing staff and DSR team on recognising and routing DSRs,HR / Compliance Training with Privacy Office,2027-03-31,>=95% completion; >=90% post-test pass rate
-6,Monthly DSR KPI dashboard; quarterly Audit Committee report; Internal Audit retest,Compliance (CCO) and Internal Audit,2027-03-31 (first report); 2027-10-31 (retest),>=98% closed within statutory deadlines for 3 consecutive months; retest closes finding
